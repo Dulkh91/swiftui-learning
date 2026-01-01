@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<playground requires-full-environment="false" swift-version="6" version="7.0" target-platform="ios">
+    <pages>
+        <page name="oop"/>
+        <page name="Untitled Page"/>
+        <page name="struct"/>
+        <page name="private"/>
+        <page name="Set array"/>
+        <page name="Set array 2"/>
+        <page name="Dictionary"/>
+        <page name="ForLoop"/>
+        <page name="Filter-Sort-Map"/>
+        <page name="protocol"/>
+        <page name="Emums"/>
+    </pages>
+</playground>
